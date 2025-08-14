@@ -2,6 +2,7 @@
   <div>
     <FormularioMembro />
     <MembrosLista />
+    <RadioUmadvel />
   </div>
 </template>
 
@@ -9,8 +10,10 @@
 import { defineComponent } from 'vue'
 import FormularioMembro from './FormularioMembro.vue'
 import MembrosLista from './MembrosLista.vue'
+import RadioUmadvel from '../Radio/RadioUmadvel.vue'
 
 export default defineComponent({
-  components: { FormularioMembro, MembrosLista }
+  components: { FormularioMembro, MembrosLista, RadioUmadvel}
 })
 </script>
+

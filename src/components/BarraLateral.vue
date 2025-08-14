@@ -40,6 +40,14 @@
                 Membros
               </router-link>
             </li>
+            <li>
+              <router-link
+                to="/radio"
+                class="button is-fullwidth is-link has-text-grey-lighter has-background-success-dark"
+              >
+                Rádio
+              </router-link>
+            </li>
           </ul>
         </aside>
       </div>
@@ -62,10 +70,7 @@ export default defineComponent({
 
 <style scoped>
 
-.layout {
-  display: flex;
-  min-height: 100vh;
-}
+
 header {
   position: fixed;
   top: 0;

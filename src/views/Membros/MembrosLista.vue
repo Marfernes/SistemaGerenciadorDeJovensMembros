@@ -15,14 +15,16 @@
           <tr>
             <th>Nome</th>
             <th>Idade</th>
-            
+            <th>Congregação</th>
+            <th>Setor</th>       
           </tr>
         </thead>
         <tbody>
           <tr v-for="membro in membros" :key="membro.id">
             <td>{{ membro.nome }}</td>
             <td>{{ membro.idade }}</td>
-           
+            <td>{{ membro.congregacao }}</td>
+            <td>{{ membro.setor }}</td>    
           </tr>
         </tbody>
       </table>
